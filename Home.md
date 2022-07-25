@@ -1,4 +1,5 @@
 # Welcome to the CardiacRecorder wiki!
+## Team Members
 <table>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/37780502/180733665-954afa59-d17c-4be8-a793-578bbb147d51.jpg" alt="3" width = 360px height = 360px></td>
