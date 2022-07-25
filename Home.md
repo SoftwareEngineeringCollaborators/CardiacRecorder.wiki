@@ -15,7 +15,7 @@
 * <a href="https://github.com/SoftwareEngineeringCollaborators/CardiacRecorder/wiki/Project-Problem-Description">Project Problem Description</a>
 * <a href="">Final Project Video</a>
 * <a href="https://github.com/users/SoftwareEngineeringCollaborators/projects/1">Project Backlog</a>
-* <a href="">User Interface Mockup</a>
+* <a href="https://github.com/SoftwareEngineeringCollaborators/CardiacRecorder/wiki/User-Interface-Mockup">User Interface Mockup</a>
 * <a href="">Storyboard Sequences</a>
 * <a href="">Work Distribution</a>
 * <a href="">Object Oriented Analysis</a>
