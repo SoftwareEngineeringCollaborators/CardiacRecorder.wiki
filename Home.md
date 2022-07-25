@@ -1,3 +1,12 @@
-Welcome to the CardiacRecorder wiki!
-![git](https://user-images.githubusercontent.com/37780502/177345237-f999ebe6-5ef3-4dcd-8387-f8079ed9409f.png)
+# Welcome to the CardiacRecorder wiki!
+<table>
+  <tr>
+    <td><img src="https://user-images.githubusercontent.com/37780502/180733665-954afa59-d17c-4be8-a793-578bbb147d51.jpg" alt="3" width = 360px height = 360px></td>
+    <td><img src="https://user-images.githubusercontent.com/37780502/180733786-d1d2a301-5830-4680-be65-18e5829b98c4.jpg" alt="2" width = 360px height = 360px></td>
+   </tr> 
+   <tr>
+      <td><h3 align='center'>Nafiul Alam</h3><h3 align='center'>Roll: 1807005</h3></td>
+      <td><h3 align='center'>Nafiul Alam</h3><h3 align='center'>Roll: 1807005</h3></td>
+  </tr>
+</table>
 
