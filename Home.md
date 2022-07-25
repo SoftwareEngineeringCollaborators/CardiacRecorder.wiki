@@ -14,7 +14,7 @@
 ##  Project Parts
 * <a href="https://github.com/SoftwareEngineeringCollaborators/CardiacRecorder/wiki/Project-Problem-Description">Project Problem Description</a>
 * <a href="">Final Project Video</a>
-* <a href="">Project Backlog</a>
+* <a href="https://github.com/users/SoftwareEngineeringCollaborators/projects/1">Project Backlog</a>
 * <a href="">User Interface Mockup</a>
 * <a href="">Storyboard Sequences</a>
 * <a href="">Work Distribution</a>
