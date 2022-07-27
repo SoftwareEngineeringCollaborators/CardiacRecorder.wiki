@@ -16,7 +16,7 @@
 * <a href="https://www.youtube.com/watch?v=YVd5OVe0624">Final Project Video</a>
 * <a href="https://github.com/users/SoftwareEngineeringCollaborators/projects/1">Project Backlog</a>
 * <a href="https://github.com/SoftwareEngineeringCollaborators/CardiacRecorder/wiki/User-Interface-Mockup">User Interface Mockup</a>
-* <a href="">Storyboard Sequences</a>
+* <a href="https://github.com/SoftwareEngineeringCollaborators/CardiacRecorder/wiki/Storyboard-Sequence">Storyboard Sequences</a>
 * <a href="">Work Distribution</a>
 * <a href="https://www.youtube.com/watch?v=_L8VihT5MwI">UI Testing</a>
 * <a href="https://www.youtube.com/watch?v=UFo9EMKKD4s">Unit Testing</a>
