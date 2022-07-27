@@ -21,5 +21,4 @@
 * <a href="https://www.youtube.com/watch?v=_L8VihT5MwI">UI Testing</a>
 * <a href="https://www.youtube.com/watch?v=UFo9EMKKD4s">Unit Testing</a>
 * <a href="">Object Oriented Analysis</a>
-* <a href="">Java Docs</a>
-*[Project Presentation](files/Java Doc/index.html "Project Presentation PDF")
+* <a href="https://github.com/SoftwareEngineeringCollaborators/CardiacRecorder/blob/main/Java%20Doc/index.html">Java Docs</a>
