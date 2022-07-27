@@ -22,4 +22,4 @@
 * <a href="https://www.youtube.com/watch?v=UFo9EMKKD4s">Unit Testing</a>
 * <a href="">Object Oriented Analysis</a>
 * <a href="">Java Docs</a>
-[Project Presentation](CardiacRecorder/Java Doc/index.html "Project Presentation PDF")
+*[Project Presentation](files/Java Doc/index.html "Project Presentation PDF")
