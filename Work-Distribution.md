@@ -19,7 +19,7 @@
    </tr>
    <tr>
       <td><h3>4. Java Doc</h3></td>
-      <td><h3>4. Commenting Methods</h3></td>
+      <td><h3>4. Readme</h3></td>
    </tr>
    <tr>
       <td><h3>5. Demo, UI Test, Unit Test Videos</h3></td>
