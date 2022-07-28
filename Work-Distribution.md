@@ -22,7 +22,7 @@
       <td><h3>4. Commenting Methods</h3></td>
    </tr>
    <tr>
-      <td><h3>5. Demo Videos</h3></td>
+      <td><h3>5. Demo, UI Test, Unit Test Videos</h3></td>
       <td><h3>5. Continuous Integration</h3></td>
    </tr>
    <tr>
