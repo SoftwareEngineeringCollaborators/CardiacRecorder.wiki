@@ -27,6 +27,6 @@
    </tr>
    <tr>
       <td><h3>6. Github Wiki</h3></td>
-      <td><h3>6. Project backlog(ToDo List)</h3></td>
+      <td><h3>6. Project backlog(To Do List)</h3></td>
    </tr>
 </table>
