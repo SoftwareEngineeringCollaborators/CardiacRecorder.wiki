@@ -1,4 +1,3 @@
-# Final UI Design
 <table>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/37780502/181494814-7503c6d9-40be-4457-800d-e4f8eb62da28.PNG"></td>
